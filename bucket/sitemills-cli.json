@@ -1,12 +1,12 @@
 {
-    "version": "1.0.35",
+    "version": "1.0.36",
     "description": "Build, deploy, and manage SiteMills apps from the command-line",
     "homepage": "https://github.com/SiteMills/sitemills-cli",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SiteMills/sitemills-cli/releases/download/v1.0.35/sitemills-win.exe#/sitemills-cli.exe",
-            "hash": "e8ebb50aa3dcae08e64ef75136b2bb6d6ec1d762af0dae35b4de0c6c305c8949"
+            "url": "https://github.com/SiteMills/sitemills-cli/releases/download/v1.0.36/sitemills-win.exe#/sitemills-cli.exe",
+            "hash": "8e88a7e4d08219bcbe0537f02a8b26c10e3a5a5165fbcbf74fb7a9c131c39e2a"
         }
     },
     "bin": "sitemills-cli.exe",
